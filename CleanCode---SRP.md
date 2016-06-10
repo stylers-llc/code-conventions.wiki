@@ -1,5 +1,5 @@
 # CleanCode SRP példa
-## rossz
+## Rossz
 ```php
 <?php
 
@@ -35,7 +35,7 @@ class Input
 }
 ```
 
-jó:
+##Jó:
 ```php
 <?php
 
